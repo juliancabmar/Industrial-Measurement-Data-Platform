@@ -124,6 +124,4 @@ Julian Cabrera Marceglia
 
 Industrial Data & Quality Systems
 
-LinkedIn
-
-GitHub
+LinkedIn: https://www.linkedin.com/in/julian-cabrera-marceglia
